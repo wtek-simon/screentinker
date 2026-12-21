@@ -2128,6 +2128,7 @@ export default {
   'library.nav.new_folder': "Ny mappe",
   'library.nav.recent': "Nylig lagt til",
   'library.nav.recent_note': "Nylig lagt til: de siste {days} dagene.",
+  'library.nav.root': "Rot",
   'library.nav.unused': "Ubrukt",
   'library.next_page': "Neste side",
   'library.page_n': "Side {n}",
